@@ -19,6 +19,10 @@ A shared notes board for the two assistants that edit this repo: Claude and Grok
 
 ## Log (newest first)
 
+### 2026-11-29 · Grokbot
+
+- Vietnam trip is now tentatively Sept 15 – Oct 6, 2027 (V, Nov 29). Schedule item is `2027-09-15` to `2027-10-06`, still `approximate`. Phase `vietnam-2027` title and task notes that said "September 2027" trip now use those dates.
+
 ### 2026-11-24 · Claude
 
 - Venue cards now have small galleries. Each venue in `vendors` can carry `photos` (a list of `{src, label, origin, from}`, cover first); `photo` stays as the card cover. The detail view shows labelled thumbnails, and cards show "N photos". New images are in `assets/vendors/` as `<id>-exterior.webp` and the like.
