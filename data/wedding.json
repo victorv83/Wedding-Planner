@@ -38,7 +38,7 @@
     },
     {
       "id": "vietnam-2027",
-      "title": "September 2027 · Vietnam",
+      "title": "Sept 15 – Oct 6, 2027 · Vietnam",
       "summary": "Fittings, the pre-wedding shoot, and printed invitations during the trip."
     },
     {
@@ -128,7 +128,7 @@
       "phase": "early-2027",
       "dueMonth": "2027-03",
       "status": "todo",
-      "notes": "Coverage starts at the home tea ceremony and continues through the reception. The September 2027 pre-wedding shoot in Vietnam is a separate booking.",
+      "notes": "Coverage starts at the home tea ceremony and continues through the reception. The pre-wedding shoot on the tentative Sept 15 – Oct 6, 2027 Vietnam trip is a separate booking.",
       "vendorName": null,
       "vendorUrl": null,
       "cost": null
@@ -254,7 +254,7 @@
       "phase": "vietnam-2027",
       "dueMonth": "2027-09",
       "status": "todo",
-      "notes": "On the September 2027 Vietnam trip, shop and fit the wedding dress, áo dài, and suit. Note what must be finished before the flight home and what can wait for alterations.",
+      "notes": "On the tentative Sept 15 – Oct 6, 2027 Vietnam trip, shop and fit the wedding dress, áo dài, and suit. Note what must be finished before the flight home and what can wait for alterations.",
       "vendorName": null,
       "vendorUrl": null,
       "cost": null
@@ -266,7 +266,7 @@
       "phase": "vietnam-2027",
       "dueMonth": "2027-09",
       "status": "todo",
-      "notes": "Schedule the pre-wedding photo shoot during the September 2027 trip. Line it up with fittings so the outfits are ready.",
+      "notes": "Schedule the pre-wedding photo shoot during the tentative Sept 15 – Oct 6, 2027 Vietnam trip. Line it up with fittings so the outfits are ready.",
       "vendorName": null,
       "vendorUrl": null,
       "cost": null
@@ -278,7 +278,7 @@
       "phase": "vietnam-2027",
       "dueMonth": "2027-09",
       "status": "todo",
-      "notes": "Design invitations in English and Vietnamese and print them in Vietnam during the September 2027 trip, in time to mail in mid-January.",
+      "notes": "Design invitations in English and Vietnamese and print them in Vietnam during the tentative Sept 15 – Oct 6, 2027 Vietnam trip, in time to mail in mid-January.",
       "vendorName": null,
       "vendorUrl": null,
       "cost": null
@@ -2372,10 +2372,10 @@
       "approximate": true
     },
     {
-      "date": "2027-09-01",
-      "endDate": "2027-09-30",
+      "date": "2027-09-15",
+      "endDate": "2027-10-06",
       "title": "Vietnam trip",
-      "detail": "Fittings for dress, áo dài and suit, pre-wedding photos, printed invitations.",
+      "detail": "Tentative. Fittings for dress, áo dài and suit, pre-wedding photos, printed invitations.",
       "kind": "trip",
       "approximate": true
     },
